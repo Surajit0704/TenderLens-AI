@@ -1,0 +1,6 @@
+{
+  "customInstructions": "Please consult CLAUDE.md for all project context and architecture guidelines.",
+  "formatting": {
+    "formatOnSave": true
+  }
+}
